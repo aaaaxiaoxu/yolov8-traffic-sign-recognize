@@ -1,0 +1,8 @@
+1）anaconda2024下载及安装教程
+https://www.bilibili.com/video/BV1rZ4HeoErB/?vd_source=43b7b00c3d5aba7661e2e3613fef9c67
+
+2）pycharm2024下载及安装教程
+https://www.bilibili.com/video/BV1yD4HeaESi/?vd_source=43b7b00c3d5aba7661e2e3613fef9c67
+
+3）使用anaconda和pycharm配置项目的pytorch环境教程
+https://www.bilibili.com/video/BV1iu4peJEDB/?vd_source=43b7b00c3d5aba7661e2e3613fef9c67

@@ -1,0 +1,2 @@
+yolov8交通标志检测识别系统讲解视频-深度学习CNN算法-python-pyqt5界面UI-带数据集-包配置
+https://www.bilibili.com/video/BV1wTyQYKEbm/?spm_id_from=333.1007.top_right_bar_window_custom_collection.content.click&vd_source=53feccf95597cdf031174b10d63ba037

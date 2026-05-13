@@ -1,0 +1,56 @@
+# macOS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Python cache / build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Training datasets
+VOCdevkit/
+datasets/
+data/
+
+# Training / evaluation outputs
+logs/
+runs/
+map_out/
+.temp_map_out/
+img_out/
+img_crop/
+
+# Model weights / exported models
+*.pt
+*.pth
+*.onnx
+*.engine
+*.weights
+*.tflite
+*.pb
+
+# Runtime output files
+res.txt
+time.txt
+
+# TensorBoard / experiment logs
+events.out.tfevents*
+wandb/
+
+# Large media generated during tests
+*.avi
+*.mov
+*.mkv

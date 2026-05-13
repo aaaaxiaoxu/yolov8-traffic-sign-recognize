@@ -1,0 +1,543 @@
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/10141.jpg 499,655,530,739,0 533,675,560,757,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/10150.jpg 1280,684,1331,738,35 793,687,846,743,10 1988,803,2024,848,11 683,694,737,746,37 927,680,981,733,37 1838,779,1882,832,44 1168,680,1221,733,0
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/10822.jpg 348,966,444,1062,2
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/10881.jpg 771,859,788,879,28
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/10954.jpg 780,742,825,789,39 885,727,919,787,34
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/10983.jpg 829,507,927,589,39 1400,516,1492,598,35 1121,501,1218,588,10 712,425,804,503,25 824,416,922,496,17 1000,503,1096,588,37 713,516,807,600,32 1287,510,1379,593,0 1618,534,1699,615,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/11108.jpg 997,986,1017,1009,6 1029,988,1049,1008,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/11237.jpg 1788,999,1815,1030,23 1774,1114,1802,1147,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/11293.jpg 1506,786,1555,836,25 1397,784,1446,833,41
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/11438.jpg 474,743,540,806,42 1194,850,1227,889,6 1107,852,1146,889,44 1150,851,1192,894,23 267,768,315,823,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/11576.jpg 1605,1010,1657,1065,20 1606,1065,1660,1121,7
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/12244.jpg 1336,811,1394,871,44 1202,708,1262,766,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/12497.jpg 670,1008,693,1031,6 720,1009,743,1032,2 695,1009,718,1032,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/12516.jpg 774,796,814,835,39 1052,786,1093,826,35 1180,786,1222,825,35 913,789,954,829,10 725,754,763,791,25 866,749,904,786,25 772,749,813,787,17 867,792,906,831,37 727,800,766,836,32 1003,788,1043,827,0 1131,786,1170,824,0 1273,784,1314,826,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/12657.jpg 673,577,762,656,16 670,664,758,747,1 35,749,89,819,34 42,680,94,743,21 34,820,86,891,3
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/12787.jpg 857,982,886,1009,42 1398,809,1457,866,23 1360,986,1388,1018,7
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/12842.jpg 182,613,262,737,15 68,570,160,705,4
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/13247.jpg 1368,610,1467,700,40 1369,922,1420,970,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/13349.jpg 1376,981,1399,1005,31 1198,984,1222,1008,12 68,993,85,1012,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/13488.jpg 1707,868,1745,909,31 1571,864,1607,903,12 1140,848,1183,889,42 1422,915,1449,939,6 1371,917,1397,943,44 1399,914,1420,941,23 982,852,1018,893,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/13812.jpg 1054,962,1082,993,6 1053,994,1082,1024,18
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/13864.jpg 262,1018,290,1046,16
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/13962.jpg 1433,956,1478,996,40
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/14210.jpg 221,873,243,902,42 155,876,178,902,14 1115,1015,1134,1044,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/14344.jpg 1218,930,1285,997,3
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/14430.jpg 1580,992,1650,1066,27
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/15033.jpg 1422,969,1456,1007,42
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/15091.jpg 1760,935,1801,1013,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/15191.jpg 1353,961,1396,1001,4 1357,1005,1390,1035,36 1240,915,1257,933,36
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/15325.jpg 1654,936,1716,1001,30
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/1559.jpg 109,887,128,922,31 39,882,61,910,12 1429,931,1443,949,12 1553,934,1570,951,44 1572,932,1585,952,23 1333,924,1352,947,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/15661.jpg 1650,803,1695,855,42 1818,887,1842,915,6 1766,885,1791,913,44 1793,885,1817,916,23 1458,796,1508,844,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/15889.jpg 1452,914,1500,965,16 909,789,959,842,44 1101,793,1155,846,23 1352,837,1387,878,20 1351,880,1375,916,7
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/15932.jpg 1856,954,1872,975,42 1951,964,1961,981,6 1933,960,1947,976,30 1962,964,1974,979,23 1798,954,1812,974,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/16041.jpg 1434,760,1500,832,32 1469,945,1524,998,38
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/16584.jpg 1277,997,1336,1056,2
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/16591.jpg 465,917,518,970,42 1225,906,1284,965,25 870,660,953,729,44
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/16934.jpg 1156,822,1193,860,35 1002,826,1037,861,32 1576,884,1640,953,3
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/16999.jpg 200,917,250,973,21
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/17057.jpg 658,884,705,951,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/1714.jpg 519,838,555,917,5
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/1729.jpg 1276,903,1301,931,31 1186,905,1212,929,12 806,875,835,906,42 1131,928,1151,949,6 1219,983,1239,1005,26 1218,1011,1240,1030,26 1220,954,1240,974,25 1109,931,1127,950,4 1154,929,1172,950,23 668,878,696,909,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/17330.jpg 1298,957,1332,992,28
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/17573.jpg 1164,941,1180,957,42 1631,1003,1646,1022,21 1123,940,1140,957,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/17577.jpg 930,942,946,959,42 866,942,882,960,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/17671.jpg 1072,911,1092,931,19 1096,911,1115,929,36
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/17697.jpg 257,641,380,782,41
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/17736.jpg 1500,1001,1529,1030,28
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/18028.jpg 2008,837,2033,874,12 1684,748,1737,804,42 1552,904,1574,927,0 1602,904,1625,927,23 1420,722,1484,786,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/18658.jpg 1229,989,1265,1025,16 328,1262,490,1439,8 1232,950,1267,988,25 1025,926,1054,955,43 914,887,945,916,21 946,888,974,917,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/19731.jpg 1200,797,1245,846,21 1160,804,1204,845,24
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/19747.jpg 1880,56,2043,239,4
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/19858.jpg 1938,941,1992,1010,7
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/19866.jpg 1637,1066,1688,1118,6 1624,959,1659,993,24
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/19944.jpg 1709,864,1789,954,41
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/20021.jpg 1326,981,1343,998,2 1326,1001,1339,1013,38
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/20047.jpg 1415,980,1436,1001,3
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/20243.jpg 979,1004,1010,1038,14 1050,1030,1095,1077,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/20408.jpg 1526,832,1552,860,39 1752,849,1773,875,35 1609,838,1632,865,10 1681,843,1703,868,10 1496,798,1522,825,25 1580,805,1605,832,25 1527,801,1553,828,17 1579,836,1604,863,37 1653,839,1678,867,37 1495,830,1522,857,32 1725,847,1749,873,0 1803,854,1824,879,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/20447.jpg 878,734,946,802,30 1754,1005,1868,1137,20 1757,1145,1865,1270,7
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/20462.jpg 764,713,823,774,21 831,713,896,772,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/20494.jpg 853,920,875,943,42 766,922,789,944,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/20499.jpg 1489,444,1596,541,35 496,474,592,565,32
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/2054.jpg 1784,615,1873,719,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/20721.jpg 1833,724,1884,788,35 1965,748,2009,805,35 1678,702,1736,765,10 1617,698,1670,758,37 1776,720,1828,777,37 1917,741,1961,794,37
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/20906.jpg 1723,821,1766,866,31 1198,817,1247,868,42 1329,919,1352,945,6 1305,919,1326,945,44 1001,817,1050,866,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/20951.jpg 1172,694,1249,771,29
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/21144.jpg 2019,880,2043,913,42 1943,926,1960,951,44 1924,872,1951,907,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/21213.jpg 163,959,206,1034,1
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/21442.jpg 118,972,139,992,7 117,946,138,966,20 1434,933,1452,952,1 932,936,951,957,23 1554,1088,1626,1167,22 1330,948,1351,966,22 1766,1083,1828,1152,14 1330,926,1348,944,14 1175,986,1194,1006,20 1344,984,1354,1003,7
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/21506.jpg 14,886,140,1048,9 192,983,235,1042,7
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/21541.jpg 60,845,85,885,30 89,848,115,888,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/21598.jpg 1317,701,1397,778,30
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/21727.jpg 1538,1005,1557,1024,2
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/21766.jpg 1548,893,1608,956,4
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/21980.jpg 666,860,701,892,31 541,870,570,902,12 168,871,192,902,42 696,909,714,934,6 673,910,692,935,23 82,881,106,909,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/22033.jpg 392,953,422,990,30
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/22146.jpg 714,985,749,1079,9 302,920,394,1069,5
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/23131.jpg 1289,980,1306,996,5 1328,961,1356,984,9 1412,817,1448,853,23 1704,927,1772,990,19 1373,808,1416,849,24 1327,804,1372,847,36
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/23249.jpg 1287,919,1309,942,42 70,908,84,932,6 1414,948,1428,965,6 45,909,57,930,30 1383,947,1398,963,44 1400,948,1411,963,23 58,910,70,930,23 1201,917,1221,940,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/23819.jpg 405,984,442,1063,42 1844,947,1894,1018,42 357,976,396,1061,14 1789,950,1834,1025,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/24431.jpg 180,849,298,1004,6
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/24844.jpg 1622,885,1686,942,22
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/24865.jpg 52,443,114,532,30
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/24872.jpg 1846,884,1872,915,31 1770,879,1799,911,12
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/24922.jpg 292,1006,348,1070,42 1636,790,1697,858,16 1636,857,1698,925,1 1517,672,1596,753,44
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/24953.jpg 184,1015,217,1051,14 1378,994,1402,1022,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/25021.jpg 1381,927,1398,949,6 1361,930,1377,949,30 1400,930,1419,949,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/25229.jpg 1766,919,1790,944,42 1796,933,1809,951,6 1813,931,1825,952,23 1924,997,1940,1016,23 1690,919,1709,942,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/25266.jpg 1572,838,1614,878,19 1683,911,1705,930,33 1616,839,1657,878,36
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/2532.jpg 1285,685,1339,737,25 1343,688,1396,740,43
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/25336.jpg 1598,911,1634,944,9
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/25506.jpg 1220,668,1314,756,37
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/25591.jpg 1782,801,1850,874,4
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/25594.jpg 1130,701,1196,765,16 1574,874,1625,925,25
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/25651.jpg 140,851,172,892,42 40,860,67,905,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/25679.jpg 1338,1000,1391,1056,32
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/2638.jpg 1271,909,1332,969,37
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/26702.jpg 361,830,380,874,6 332,823,357,868,0 384,834,401,880,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/2676.jpg 1424,1025,1487,1089,32
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/2686.jpg 1170,652,1222,705,30 905,663,958,715,44 965,658,1017,712,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/26900.jpg 1744,985,1764,1010,7
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/27772.jpg 1840,609,2009,802,3
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/27850.jpg 537,1006,564,1042,30
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/27892.jpg 1229,872,1278,924,30 1104,925,1126,949,30
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/28017.jpg 752,1276,784,1308,6 749,1308,782,1337,18 749,1340,782,1369,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/28230.jpg 1219,925,1237,943,31 1154,924,1173,945,12 885,911,905,932,42 788,912,808,933,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/28337.jpg 619,1036,640,1058,42 1564,913,1610,958,25 1567,949,1608,996,20 1566,1000,1606,1049,7
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/28700.jpg 1919,932,1938,950,42 1931,952,1944,969,6 1914,950,1930,969,30 1946,952,1961,973,23 1846,930,1865,952,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/2875.jpg 1324,923,1384,990,22 1330,986,1381,1036,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/28979.jpg 1201,724,1269,786,0 1275,726,1336,790,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/29237.jpg 388,927,404,947,4 406,929,422,947,23 1272,933,1288,948,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/29255.jpg 836,1002,860,1024,42 965,886,993,914,4 706,893,736,921,14 1121,1013,1142,1037,20
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/29381.jpg 834,801,902,871,15 743,802,811,868,4
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/29532.jpg 1700,962,1751,1017,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/29810.jpg 542,1016,583,1058,22
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/29871.jpg 1088,882,1116,910,0 1118,883,1146,911,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/30128.jpg 1811,407,1894,552,42
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/30271.jpg 1476,582,1584,692,6 1254,576,1364,672,44 1374,566,1476,674,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/3047.jpg 1321,953,1350,981,26 1320,991,1349,1020,26 1323,909,1352,940,25
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/30629.jpg 1398,965,1418,984,8
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/307.jpg 864,832,911,882,22 915,834,959,878,40
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/30863.jpg 1527,963,1604,1034,40 1084,905,1115,934,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/31241.jpg 1836,970,1864,990,5 338,852,359,889,12 1335,904,1362,932,12 326,881,346,911,30 1467,913,1490,940,30 1489,916,1509,940,23 245,833,272,880,14 1231,904,1259,930,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/31634.jpg 1698,906,1760,975,37
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/31812.jpg 1768,907,1815,956,21 1766,855,1814,905,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/32092.jpg 481,923,500,947,6 453,926,477,948,30
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/32107.jpg 1823,968,1851,999,5 1845,871,1869,898,6 1815,872,1840,900,30
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/32239.jpg 106,598,172,676,22
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/32333.jpg 62,938,132,1064,1
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/32355.jpg 1334,939,1372,990,12 831,984,863,1018,42 1713,970,1751,1012,22
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/32418.jpg 1278,979,1309,1013,42
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/32493.jpg 928,809,965,845,35 769,816,805,850,10 696,817,732,852,37 853,810,889,846,0 1065,804,1104,840,0 1224,802,1261,841,0
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/32530.jpg 661,801,703,843,42 1177,855,1209,888,6 1107,853,1140,893,44 1140,856,1176,889,23 502,810,542,851,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/3264.jpg 1001,808,1048,854,34
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/33102.jpg 56,1016,91,1073,42 1191,887,1215,915,30 0,1021,39,1077,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/33229.jpg 1266,717,1341,791,34 1342,722,1416,792,44
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/33783.jpg 1955,981,2035,1062,21
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/33786.jpg 1457,739,1503,793,21 1515,744,1564,793,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/3397.jpg 1457,814,1505,865,31 719,823,757,864,12 1356,807,1401,855,30 1215,802,1262,849,44 1164,800,1209,845,13 1267,803,1314,850,23 527,832,558,870,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/34085.jpg 868,941,888,963,42 1107,968,1123,983,6 1078,968,1091,986,30 1092,965,1107,986,23 788,944,806,964,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/34119.jpg 1609,776,1656,822,39 1765,792,1809,840,35 1690,782,1734,833,37 1524,766,1572,817,32
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/34442.jpg 1236,905,1259,929,28 1214,908,1235,928,19
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/34444.jpg 628,938,689,1009,29
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/34586.jpg 863,891,890,914,31 781,893,801,916,12
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/34919.jpg 1277,923,1292,942,0 1294,925,1313,944,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/35198.jpg 1142,760,1198,817,30
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/35492.jpg 809,903,840,936,0 809,938,841,970,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/35496.jpg 1210,996,1225,1014,6 1357,594,1424,663,30 1209,979,1227,997,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/35653.jpg 1227,917,1269,969,6 1227,967,1273,1023,18
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/35834.jpg 1115,1278,1141,1303,44 1147,1278,1174,1303,23 1190,1275,1216,1302,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/35861.jpg 1370,854,1402,890,4 1369,900,1402,934,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/35879.jpg 1105,600,1214,690,24
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/36194.jpg 416,930,483,1002,8
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/36459.jpg 1765,814,1806,868,44 1850,823,1890,876,23 1684,530,1760,621,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/36599.jpg 1342,936,1359,953,42 1217,936,1234,956,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/36665.jpg 478,991,527,1061,44
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/36909.jpg
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/36912.jpg 858,1005,877,1023,42
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/36939.jpg 55,994,118,1072,21
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/37212.jpg 835,926,863,956,42 1132,956,1154,976,6 1089,957,1109,978,30 1113,955,1131,978,23 732,929,756,957,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/37678.jpg 1149,880,1175,907,0 1178,878,1205,907,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/37728.jpg 1752,943,1782,981,2 1748,987,1777,1015,38
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/37732.jpg 924,945,943,965,42 1117,955,1129,972,6 1086,957,1100,971,30 1102,958,1115,973,23 859,945,874,962,14 2028,885,2047,914,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/37992.jpg 1527,871,1562,904,36
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/38485.jpg 629,161,780,272,27
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/38572.jpg 190,1001,256,1080,2
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/38865.jpg 1032,854,1062,881,26 1069,812,1100,842,11 1030,814,1060,844,30
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/38875.jpg 752,755,807,809,21 810,758,863,812,23 1660,808,1686,842,33
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/38907.jpg 1598,790,1625,823,25 1628,795,1656,828,43 1344,927,1371,956,13 1626,834,1653,868,29
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/39047.jpg 1539,1358,1564,1386,21 1359,1222,1397,1262,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/39052.jpg 1885,850,1917,893,35 1743,832,1782,883,10 1664,825,1706,875,37 1819,841,1855,889,37 1483,813,1532,864,32
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/39162.jpg 1627,978,1666,1026,42 2019,979,2046,1014,6 2019,1020,2046,1055,18 787,983,819,1011,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/39404.jpg 668,936,684,953,8 1765,874,1786,902,2
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/39519.jpg 148,911,169,941,4 147,866,169,894,13
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/39586.jpg 1446,880,1477,909,19 1480,881,1507,909,36
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/40023.jpg 226,946,304,1033,41
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/40540.jpg 1466,817,1553,912,3
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/40739.jpg 1137,933,1156,951,34 1101,930,1118,950,4 1157,933,1176,952,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/40884.jpg 1485,930,1511,967,25
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/41185.jpg 1336,915,1359,940,0 1361,913,1384,941,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/41400.jpg 1242,978,1275,1008,40 1076,923,1100,945,23 1711,982,1727,1002,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/4152.jpg 896,931,919,955,42 1107,947,1124,964,6 1088,949,1104,967,30 1128,949,1143,966,23 830,935,853,958,14 49,983,67,1008,20 52,1010,68,1031,7
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/41687.jpg 1649,913,1684,951,31 1391,939,1428,976,12 954,964,975,986,42 1357,927,1394,969,25 881,912,900,930,11
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/41864.jpg 379,940,452,1012,9
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/42102.jpg 170,1016,225,1089,4 169,940,221,1014,41
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/42115.jpg 91,926,126,989,27
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/42154.jpg 169,870,191,904,31 114,880,134,909,12
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/4280.jpg 1444,733,1515,802,29
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/43058.jpg 365,804,476,940,7
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/43061.jpg 1223,959,1240,979,15 1200,958,1216,979,4
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/43477.jpg 1276,937,1324,986,0
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/43652.jpg 712,915,746,950,2
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/44063.jpg 1216,995,1244,1023,6 1217,961,1245,992,4 1172,980,1197,1009,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/44171.jpg 1470,990,1486,1004,34 1741,998,1755,1012,34 1265,984,1281,998,28 1385,981,1402,999,18 1470,968,1487,986,18 1567,991,1584,1009,18 1652,993,1669,1011,18 1740,979,1757,994,18 1821,1001,1833,1015,18 1892,985,1907,1001,18
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/44231.jpg 1286,796,1335,854,6 1172,788,1229,850,44 1233,790,1282,854,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/44403.jpg 1,349,99,488,23 1028,991,1057,1019,33 221,922,282,1025,7
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/4453.jpg 1692,957,1750,1018,29
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/44565.jpg 1840,886,1906,966,42 1633,793,1673,830,30 1453,884,1542,974,14 1593,781,1634,822,36
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/4505.jpg 1261,928,1277,944,44 1281,926,1298,943,23 742,983,760,1002,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/45247.jpg 1081,616,1162,696,12
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/4539.jpg 1204,883,1233,911,19 1237,883,1268,911,36
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/4545.jpg 1253,1002,1274,1029,18 1322,989,1342,1024,18
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/45626.jpg 801,903,824,925,31 393,892,413,914,12 739,969,755,985,22 756,901,779,924,30 697,904,717,924,44 676,903,694,925,13 719,903,738,924,23 269,893,292,915,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/45848.jpg 84,902,176,1039,38
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/46017.jpg 1173,735,1219,771,12 1701,743,1737,789,30 1739,749,1772,793,23 1094,732,1135,776,14 1321,822,1344,844,33
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/46116.jpg 800,908,825,933,6 774,907,798,933,30 830,906,850,930,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/46128.jpg 30,837,58,874,42 1373,911,1396,935,42 1265,905,1290,930,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/4636.jpg 1163,895,1191,923,31 1078,895,1109,924,12 856,897,883,925,42 1084,931,1100,950,6 1064,932,1081,949,44 754,901,780,925,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/46678.jpg 1181,802,1220,838,30
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/46718.jpg 991,877,1023,910,0 1026,877,1057,910,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/46785.jpg 714,879,734,901,31 305,868,325,891,12 652,943,667,960,22 670,879,692,900,30 613,881,632,900,44 594,880,611,899,13 632,880,651,900,23 201,870,218,892,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/46861.jpg 860,961,907,1005,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/46969.jpg 14,998,40,1038,9 1156,847,1197,884,36
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/47074.jpg 1444,930,1484,974,25
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/47124.jpg 1556,829,1595,875,42 1667,906,1689,928,6 1622,906,1642,927,30 1646,903,1664,928,23 1387,822,1431,867,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/47229.jpg 737,984,777,1021,22 1557,1024,1592,1057,6 1558,988,1590,1021,18
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/47252.jpg 520,931,576,1003,21
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/47280.jpg 2005,804,2034,849,21 823,889,846,908,12 1114,892,1133,913,30 1139,895,1159,914,23 758,890,777,911,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/47316.jpg 1649,906,1669,931,6 1604,904,1625,928,44 1625,906,1647,930,23 1442,872,1473,905,42 1310,869,1344,901,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/47444.jpg 869,973,911,1027,21
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/47575.jpg 1185,1023,1216,1056,42 1418,997,1504,1091,2
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/47605.jpg 1382,1000,1425,1039,38
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/47639.jpg 1309,964,1330,982,24
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/47720.jpg 1791,928,1869,1004,44 1796,846,1865,923,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/47722.jpg 1442,692,1512,765,21 1368,674,1445,749,24 1282,666,1368,741,36
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/48394.jpg 1038,709,1117,785,4 1132,708,1209,786,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/4843.jpg 1343,681,1415,755,31 983,676,1060,752,12 726,788,740,820,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/48482.jpg 817,893,844,926,42 1160,917,1184,943,6 1107,915,1134,940,44 1135,915,1157,940,23 703,893,731,925,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/48558.jpg 11,237,154,431,6
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/48835.jpg 1375,973,1400,1007,5 1756,820,1788,856,4
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/48961.jpg 1360,978,1377,999,1 29,961,49,985,42 853,996,877,1021,42 1768,834,1794,876,14 641,888,666,914,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/49483.jpg 1276,979,1296,1003,21
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/49574.jpg 1231,767,1284,815,31 152,469,226,580,31 991,768,1039,819,12
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/49607.jpg 653,855,720,923,41
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/49702.jpg 328,929,402,1001,25
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/4986.jpg 1148,889,1179,916,15
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/49947.jpg 1257,1071,1296,1147,6 1263,1001,1294,1060,18
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/50159.jpg 354,753,397,821,6 262,732,309,801,44 310,744,354,810,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/50191.jpg 1273,897,1300,925,42 1178,901,1205,926,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/50442.jpg 1901,914,1937,961,30
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/5045.jpg 1510,840,1550,884,37 1789,872,1820,909,13
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/50487.jpg 1795,588,1859,657,25 1564,773,1644,858,15 1653,578,1723,656,21 1730,592,1794,668,41
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/5095.jpg 1306,813,1348,854,0 1351,812,1392,854,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/51479.jpg 1672,896,1708,933,3
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/51545.jpg 1232,917,1253,938,31 1160,915,1181,938,12 779,867,811,903,42 886,988,903,1007,30 542,883,573,915,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/5161.jpg 1293,875,1353,934,4
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/51809.jpg 385,804,468,901,42 1413,641,1501,732,30 152,614,232,712,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/51829.jpg 1879,973,1900,997,26 1878,937,1900,963,26 1878,902,1898,927,25 136,817,171,861,42 1378,856,1410,886,42 1240,860,1272,889,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/51884.jpg 573,900,586,931,12 1249,928,1266,953,12 1987,894,2000,930,12 1374,932,1390,950,30 1394,932,1409,953,23 528,894,543,918,14 1169,930,1193,955,14 1912,901,1937,929,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/52658.jpg 219,416,292,505,16 603,772,709,903,43 311,501,396,605,1 419,472,516,583,34
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/52795.jpg 1314,965,1339,999,5
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/52894.jpg 686,184,902,349,2
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/52944.jpg 725,700,786,753,42 372,717,425,773,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/52950.jpg 1250,936,1279,967,2
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/5296.jpg 278,753,321,809,42 115,784,148,838,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/52962.jpg 1541,1064,1588,1114,30
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/52974.jpg 1194,782,1235,823,6 1146,783,1189,823,44 1241,784,1283,826,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/5304.jpg 1179,809,1229,855,6 1120,806,1170,853,4 1241,809,1285,858,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/53145.jpg 1753,973,1781,1005,28
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/53202.jpg 887,670,949,728,25 956,665,1015,726,43 957,760,1019,821,4 408,859,474,935,29
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/53447.jpg 1878,688,1942,763,12 1458,641,1542,724,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/5349.jpg 1053,932,1074,953,30
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/53540.jpg 959,651,1034,726,31 628,782,700,853,43 791,660,872,734,30 577,676,642,745,44 498,682,567,748,13 649,666,719,742,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/54013.jpg 1890,915,1915,944,31 1537,842,1576,884,12 1818,1000,1836,1021,22 1841,909,1863,937,30 1766,906,1788,932,44 1739,902,1763,931,13 1794,906,1818,936,23 1289,822,1332,866,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/54035.jpg 997,906,1063,991,7
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/54381.jpg 1607,875,1679,949,12 546,984,580,1022,42
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/54397.jpg 452,881,480,911,42 373,888,398,918,14 1414,1019,1434,1048,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/54774.jpg 1884,1025,1938,1087,6 1882,966,1934,1025,18
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/54849.jpg 1545,357,1672,477,27
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/550.jpg 1296,904,1362,974,22
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/55073.jpg 1156,987,1173,1003,0 1119,993,1130,1005,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/55246.jpg -15,779,53,853,2 1903,1003,1933,1037,21
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/55277.jpg 527,949,595,1019,2
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/55983.jpg 1190,543,1314,657,29
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/56141.jpg 1349,952,1375,981,37 1386,1058,1413,1085,4 1350,997,1374,1025,0
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/56474.jpg 1486,803,1554,872,38
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/56605.jpg 86,929,138,992,2
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/56645.jpg 1041,921,1064,986,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/5679.jpg 1532,1332,1572,1374,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/56796.jpg 904,801,947,845,44
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/56959.jpg 91,717,134,769,27
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/57031.jpg 650,640,743,728,15
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/57102.jpg 942,934,956,952,12 858,937,872,952,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/57591.jpg 1892,1284,1922,1319,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/57695.jpg 429,783,462,830,35 167,729,209,783,32 360,767,394,813,32
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/57734.jpg 991,981,1018,1027,40 536,886,560,913,23 601,990,623,1016,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/57778.jpg 1427,975,1446,992,38
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/58189.jpg 1726,852,1795,958,2
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/58482.jpg 1221,923,1267,979,2
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/58553.jpg 822,537,910,621,6 1098,541,1187,625,4
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/58753.jpg 1840,933,1855,957,12 524,815,540,858,23 1763,930,1779,956,14 314,887,341,947,20 313,955,339,1014,7
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/58775.jpg 646,1012,706,1072,22
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/59557.jpg 1739,951,1758,974,14 132,976,152,1005,42 1872,822,1922,886,42
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/59830.jpg 382,857,411,902,30
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/59841.jpg 1264,884,1296,915,0 1264,919,1300,953,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/60258.jpg 1280,819,1324,868,6 1177,814,1226,865,44 1229,820,1276,868,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/60352.jpg 786,874,812,907,6 760,876,783,908,30 816,870,844,905,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/60704.jpg 1498,323,1649,462,6 1300,296,1472,443,30 1668,349,1776,486,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/6081.jpg 1064,877,1094,907,0 1096,878,1125,908,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/60943.jpg 1271,905,1292,927,42 1193,907,1210,925,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/61130.jpg 1273,945,1308,980,25
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/61257.jpg 228,379,332,483,27
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/61322.jpg 1892,719,1918,767,26 1894,775,1920,822,0 1895,830,1923,880,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/61508.jpg 1541,856,1617,931,22
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/61781.jpg 1259,973,1283,993,40
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/61849.jpg 1314,941,1337,965,25 1312,909,1340,938,21 1292,882,1321,914,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/61891.jpg 285,621,339,707,42 318,802,343,855,6 255,790,285,839,44 286,794,311,847,23 25,514,102,625,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/62636.jpg 1664,876,1740,955,22
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/62845.jpg 1382,895,1405,920,0 1407,895,1431,922,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/6286.jpg 1467,912,1487,934,0 1490,914,1509,937,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/6300.jpg 300,978,328,1016,17 1471,984,1500,1015,2
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/63033.jpg 1884,944,1961,1026,36
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/63083.jpg 1563,983,1576,1000,40 1992,903,2009,925,28 2009,902,2023,923,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/63140.jpg 1822,900,1850,930,30
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/6316.jpg 390,884,540,1093,25 397,715,516,879,44
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/63496.jpg 1057,564,1076,672,42 210,823,235,867,6 143,810,173,863,30 177,822,203,864,23 986,388,1015,536,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/63800.jpg 867,938,885,956,6 1005,814,1038,849,30 845,937,865,958,30 1042,813,1079,851,23 888,938,903,954,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/63941.jpg 69,871,92,898,21 93,871,114,900,23 1437,880,1460,903,42 1753,891,1773,913,44 1774,891,1795,918,23 1281,873,1305,897,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/64069.jpg 744,835,784,875,42 1145,901,1167,924,6 1118,900,1140,927,44 1171,901,1192,924,23 604,843,638,877,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/64295.jpg 315,955,327,979,21 313,981,333,1003,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/64687.jpg 1116,1082,1166,1144,18
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/648.jpg 509,756,568,823,42 307,782,354,841,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/64912.jpg 1019,745,1058,783,35 1157,741,1197,780,35 882,753,921,791,10 830,757,870,793,37 965,748,1005,785,37 1103,743,1143,781,37
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/65079.jpg 744,889,770,925,40
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/65126.jpg 56,1005,82,1042,2
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/65298.jpg 210,847,235,876,42 45,901,57,922,6 389,948,403,964,26 388,975,403,993,26 386,917,404,939,25 22,900,40,920,0 59,901,75,923,23 115,835,143,865,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/65334.jpg 945,998,965,1044,5
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/65337.jpg 268,838,291,885,6 215,825,239,874,30 780,609,819,715,42 617,437,690,590,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/65455.jpg 944,766,989,809,39 1208,766,1252,808,35 1076,766,1121,808,10 889,722,932,763,25 943,719,987,761,17 1023,766,1066,809,37 891,771,935,812,32 1152,767,1196,807,0 1312,764,1360,808,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/65521.jpg 1000,728,1062,789,35 1172,730,1232,788,35 830,732,890,789,10 769,733,826,790,37 937,729,998,786,37 1108,729,1168,785,37
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/65760.jpg 1355,749,1416,812,27
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/65891.jpg 1329,901,1377,945,42 1992,893,2020,928,16 1992,928,2021,964,1 1625,852,1661,889,30 1184,774,1237,828,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/65912.jpg 982,772,1036,821,8 810,768,858,818,30
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/6595.jpg 1173,848,1204,876,30
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/65951.jpg 1110,913,1202,1009,8
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/66317.jpg 1928,609,2002,697,15 2004,630,2050,714,0
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/66590.jpg 654,808,684,876,0 657,928,682,981,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/66988.jpg 1617,806,1657,856,42 1492,807,1536,859,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/67042.jpg 1319,961,1343,997,5 1611,944,1640,973,4 1834,723,1876,781,4
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/67203.jpg 1433,735,1581,862,5
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/67207.jpg 637,460,741,555,39 1367,454,1470,545,35 515,380,614,465,25 635,361,738,449,17 518,476,616,567,32 1627,482,1715,571,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/67313.jpg 1470,985,1534,1056,26
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/6733.jpg 306,972,336,1000,6 309,1002,332,1024,18
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/67880.jpg 186,549,252,657,25
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/68031.jpg 802,998,848,1082,9
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/68259.jpg 386,826,485,942,8
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/68651.jpg 1523,911,1550,937,0
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/6869.jpg 919,1309,943,1333,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/68863.jpg 837,236,1046,401,40 1052,232,1261,400,30 1356,266,1549,414,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/68881.jpg 1729,788,1781,846,22 1138,924,1148,933,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/68955.jpg 1783,691,1848,763,8 1418,615,1501,694,4
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/69076.jpg 1689,773,1734,826,42 1863,864,1886,902,6 1802,859,1830,900,44 1828,863,1860,900,23 1465,751,1525,819,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/69525.jpg 758,848,786,877,25 754,894,789,929,44
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/69539.jpg 457,613,523,679,27
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/69553.jpg 988,937,1005,955,0 1007,938,1023,954,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/69591.jpg 1454,925,1484,953,9
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/69593.jpg 1672,896,1710,942,22 1675,951,1706,1002,18
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/69612.jpg 1853,873,1883,909,31 1748,869,1780,904,12
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/69702.jpg 311,965,336,997,40
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/6987.jpg 91,697,145,776,19 147,713,200,787,36 209,927,258,982,36
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/70121.jpg 1777,877,1801,906,6 1752,875,1776,905,30 1801,879,1826,909,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/70140.jpg 537,1006,581,1049,42 1630,878,1668,921,16 1274,834,1318,877,44
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/7018.jpg 929,749,980,796,39 1215,744,1264,792,35 1074,744,1123,792,10 869,698,918,746,25 928,694,978,743,17 1010,747,1060,795,37 871,752,919,799,32 1153,745,1203,792,0 1327,744,1376,795,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/70202.jpg 682,1236,716,1270,21
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/70780.jpg 1116,734,1186,801,21 1174,737,1245,800,36
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/70827.jpg 1168,394,1247,464,6 1167,475,1246,545,13
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/71133.jpg 517,978,551,1010,5
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/71183.jpg 1782,918,1825,969,21 1781,972,1828,1025,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/71525.jpg 1384,548,1538,692,4
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/72099.jpg 1485,242,1656,376,24
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/72110.jpg 703,1013,735,1044,42 1436,786,1493,844,44
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/72174.jpg 542,1101,567,1153,11
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/72256.jpg 1547,852,1582,890,25 1465,850,1500,886,4 1506,851,1541,888,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/72469.jpg 1554,842,1594,885,31 1333,810,1380,857,12 -1,1018,63,1125,42 409,1045,457,1092,27
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/7248.jpg 1996,697,2048,778,14 653,910,676,937,31 573,911,603,941,12 402,916,422,939,42 758,948,774,964,6 741,945,757,966,44 777,947,792,965,23 325,919,344,943,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/72500.jpg 704,947,722,968,23 555,949,571,965,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/72632.jpg 1032,931,1059,960,4 1061,935,1086,963,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/72671.jpg 1302,916,1321,934,0 1326,916,1343,935,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/72804.jpg 19,828,113,936,29
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/72848.jpg 198,482,280,612,3
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/73118.jpg 1516,966,1541,991,30 1517,991,1542,1015,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/7316.jpg 768,236,972,391,44 985,219,1198,372,23 1758,802,1859,948,20 1752,961,1863,1111,7
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/73557.jpg 1393,811,1428,843,31 911,855,939,884,12 1323,810,1356,844,30 1221,809,1255,844,44 1182,810,1214,844,13 1257,808,1292,844,23 740,865,767,892,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/73795.jpg 57,1315,88,1344,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/73884.jpg 1451,875,1523,950,21 1455,949,1525,1022,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/74140.jpg 133,970,176,1029,2
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/74528.jpg 1077,690,1159,768,21 990,672,1078,745,36
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/74857.jpg 266,949,294,994,5 48,753,84,825,6 1387,876,1410,915,6 168,911,204,951,26 209,912,243,952,26 91,765,131,830,25
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/74925.jpg 1046,805,1088,841,35 916,810,954,846,10 874,812,910,850,37 1004,806,1042,844,37
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/75000.jpg 910,822,954,865,30
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/75339.jpg 1129,647,1199,715,27
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/75458.jpg 1632,911,1664,943,22 878,935,910,966,21 879,902,909,933,23 1630,870,1662,903,14 1082,896,1094,907,14 1142,895,1154,907,14 1597,1007,1628,1036,33 1380,984,1427,1033,20 1730,977,1745,1018,7
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/75624.jpg 1405,882,1436,913,42 1570,919,1589,945,6 375,984,392,1011,26 374,913,389,941,25 1526,918,1548,941,44 1549,916,1568,943,23 1286,878,1317,907,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/75636.jpg
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/75951.jpg 1311,883,1342,918,31 1208,882,1241,912,12 534,737,590,801,42 1137,931,1157,953,6 797,976,826,1007,30 1115,928,1137,954,30 1160,931,1181,952,23 168,794,200,842,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/76207.jpg 1071,711,1198,841,5 54,902,162,1032,41
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/76439.jpg 313,1015,332,1056,42 1875,1000,1901,1038,42 1164,920,1185,940,30 282,1016,304,1060,14 1841,1001,1865,1040,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/76714.jpg 906,776,940,810,42 696,786,725,821,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/76968.jpg 1055,931,1071,946,4 1055,952,1071,969,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/77030.jpg 1914,960,1942,996,22
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/77179.jpg 1790,758,1834,806,37
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/77193.jpg 964,884,992,912,37
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/77340.jpg 32,955,60,990,25
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/77358.jpg 1485,866,1513,897,0 1515,866,1546,899,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/7758.jpg 176,876,229,933,42 49,742,104,810,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/77589.jpg 1290,876,1326,914,6 1521,702,1588,777,2 1253,876,1289,912,4 1329,874,1363,914,23 1921,937,1954,986,20 1919,986,1953,1034,7
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/77681.jpg 50,556,126,663,42 1275,781,1325,838,6 1161,778,1211,835,44 1218,782,1268,835,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/78306.jpg 1074,1110,1261,1408,6 1124,796,1184,1106,18
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/78430.jpg 1650,1018,1666,1036,6
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/78456.jpg 1736,800,1808,878,21 1736,723,1813,799,36 1207,918,1236,944,36
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/78631.jpg 548,907,569,927,42 450,909,472,936,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/78875.jpg 408,972,438,1036,3
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/78924.jpg 784,886,812,915,12 1135,894,1159,922,30 1164,896,1191,920,23 700,887,728,914,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/79064.jpg 1617,772,1650,810,16 1577,769,1609,806,25 1271,919,1300,951,43
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/79681.jpg 1673,948,1754,1032,12
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/79900.jpg 42,993,73,1025,42 592,1010,616,1034,1 68,909,100,941,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/79904.jpg 1837,901,1933,1010,12 1110,989,1124,1003,12 583,950,684,1060,42
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/79969.jpg 1623,829,1681,888,4 1695,916,1741,974,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/80114.jpg 1904,913,1917,929,44 1917,915,1927,931,23 207,874,296,1030,20 208,1058,295,1212,7
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/80463.jpg 418,770,490,834,33 833,916,853,936,33
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/80581.jpg 1302,820,1338,857,26 1303,863,1337,900,0 1301,903,1336,941,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/8072.jpg 1411,985,1433,1007,25
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/80835.jpg 1354,846,1392,886,22 1393,847,1434,885,40 1181,904,1202,927,4
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/80906.jpg 1039,939,1060,962,15 1964,712,2017,780,21
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/81054.jpg 1323,967,1365,1013,36
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/81292.jpg 1841,912,1882,954,30
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/81350.jpg 1998,794,2046,852,31 1741,760,1797,824,12 1165,965,1184,985,42
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/81671.jpg 1234,917,1260,944,4
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/81884.jpg 761,890,786,912,12 606,890,632,912,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/8216.jpg 109,833,141,875,4 108,877,142,918,23 720,1109,737,1125,33 109,936,137,971,20 108,975,138,1011,7
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/82236.jpg 1934,650,2013,754,37
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/82245.jpg 1374,978,1454,1066,22
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/82392.jpg 1449,629,1516,698,0 1521,629,1586,693,36
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/82399.jpg 1230,897,1253,922,44 1256,898,1279,925,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/82423.jpg 1514,413,1648,538,4
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/8247.jpg 862,940,906,985,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/82608.jpg 1678,394,1752,530,2
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/82699.jpg 1213,869,1238,900,34 1149,866,1178,896,4 1243,872,1270,899,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/82720.jpg 1521,566,1619,664,6 1292,548,1401,646,44 1408,556,1513,656,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/82802.jpg 293,1280,333,1326,30
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/83030.jpg
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/83257.jpg 1050,970,1080,1008,19 1052,926,1080,969,36
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/83509.jpg 1341,896,1368,923,42 1432,942,1446,959,6 1413,940,1428,960,44 1449,942,1464,962,23 1231,896,1257,922,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/83525.jpg 1347,905,1366,926,42 1451,929,1467,947,30 1469,930,1484,949,23 1253,903,1280,928,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/83628.jpg 912,796,952,836,39 1177,791,1218,832,35 1048,793,1088,833,10 863,753,904,792,25 912,752,952,790,17 998,794,1040,835,37 864,798,905,837,32 1129,792,1171,832,0 1286,790,1324,830,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/83650.jpg 1796,1011,1835,1054,22
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/84119.jpg 903,948,920,965,44 921,948,937,965,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/84138.jpg 930,932,952,950,12 861,932,885,952,14 1098,684,1175,756,36
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/84181.jpg 1657,1075,1689,1115,26 1694,1076,1727,1118,26 1591,1073,1620,1112,16 1563,1075,1590,1113,25 1624,1075,1653,1115,25 93,994,109,1013,21
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/84576.jpg 838,993,856,1009,42 1354,764,1392,805,25 1432,928,1469,968,20 1436,985,1473,1027,7
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/84591.jpg 878,920,897,941,42 1213,826,1258,877,6 1117,829,1162,875,44 1167,831,1211,875,23 800,920,821,943,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/85054.jpg 977,938,992,950,12 1084,935,1097,949,44 1100,934,1112,951,23 893,936,913,953,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/85284.jpg 15,974,62,1036,27
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/85490.jpg
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/85671.jpg 402,849,425,893,6 378,843,401,888,0 423,857,448,897,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/85708.jpg 1261,991,1300,1036,9
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/85781.jpg 676,889,710,938,22
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/85915.jpg 1377,621,1436,709,21 1288,621,1386,706,24
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/8594.jpg 1419,915,1442,938,31 1346,918,1365,936,12 1092,886,1119,914,42 960,888,988,914,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/86402.jpg 1976,948,1998,973,12 1976,913,1998,938,36
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/86461.jpg 1184,852,1219,889,6 1142,852,1179,890,30 1222,852,1263,892,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/86483.jpg 883,909,899,928,12 753,910,773,930,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/86571.jpg 920,289,1098,426,35 458,352,606,482,10 310,384,446,513,37 734,302,910,442,0
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/86761.jpg 1095,986,1109,1002,2 1117,986,1133,1002,38
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/86771.jpg 729,867,762,901,8
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/86793.jpg 1117,945,1160,987,6 1118,905,1160,945,18
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/86841.jpg 1699,786,1748,838,30
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/86931.jpg 779,853,830,907,15 1220,857,1271,912,15 1648,884,1696,933,15 1895,907,1933,948,15
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/86958.jpg 876,876,902,900,31 794,880,818,904,12 720,912,735,930,6 698,914,715,932,30 739,912,755,930,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/87110.jpg 1765,914,1787,938,6 1739,914,1762,938,30 1789,911,1810,936,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/8734.jpg 401,860,435,898,31 320,861,357,898,30 215,867,247,900,44 176,868,210,903,13 250,865,283,902,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/87408.jpg 1091,817,1116,847,12 1400,826,1425,852,30 1426,825,1452,855,23 1040,817,1066,845,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/87567.jpg 592,731,659,794,42 1446,935,1496,989,26 1444,1009,1500,1061,26 1447,855,1498,913,25 363,751,417,811,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/87590.jpg 1119,942,1136,959,25 1536,1050,1572,1086,18 1760,989,1781,1017,18
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/87695.jpg 1120,893,1146,924,6 1088,896,1115,924,30 1147,895,1176,925,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/87847.jpg 1765,892,1788,925,42 1694,892,1719,920,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/87848.jpg 317,581,371,676,42 1785,859,1819,900,42 1646,855,1677,889,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/88473.jpg 450,820,489,870,44 489,824,528,874,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/88576.jpg 1697,821,1788,908,16 1698,912,1786,1005,1 1086,765,1153,828,30
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/88842.jpg 1326,512,1396,577,4
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/89136.jpg 1494,947,1521,973,22 682,967,710,994,14 938,965,968,994,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/89421.jpg 1480,951,1494,967,14 1720,242,1837,359,27
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/89948.jpg 567,805,585,855,44 588,811,606,861,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/90377.jpg 915,928,940,950,12 1896,814,1930,855,12 361,1005,376,1019,5 1397,973,1414,994,5 44,932,60,957,30 1106,930,1125,947,30 60,930,78,960,23 1127,925,1151,951,23 818,931,843,956,14 1797,842,1826,880,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/90459.jpg 1236,1014,1282,1061,5 1968,958,1985,979,4 1985,959,2001,978,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/9051.jpg 1340,797,1371,830,39 1545,811,1572,842,35 1630,820,1657,847,35 1448,805,1477,837,10 1301,761,1333,790,25 1412,769,1440,798,25 1341,762,1371,791,17 1412,803,1441,834,37 1303,799,1332,828,32 1512,810,1539,838,0 1599,816,1624,845,0 1690,821,1716,853,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/91025.jpg 1832,740,1864,782,44 1872,747,1902,787,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/91079.jpg 205,615,267,709,28 272,645,331,748,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/91233.jpg 696,740,761,802,4 938,726,1002,789,4 1182,718,1252,782,4
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/91276.jpg 700,810,747,861,12 969,967,980,978,12 537,821,577,867,14 929,969,940,980,14 1038,942,1055,956,36
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/9150.jpg 600,782,657,836,42 1200,850,1235,885,6 1121,844,1157,885,44 1160,847,1197,886,23 415,800,459,850,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/9161.jpg 969,954,1017,1020,41
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/91884.jpg 1093,976,1124,1004,6 1094,946,1126,973,18
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/920.jpg 1381,825,1426,880,25 1497,924,1513,942,21 1515,925,1531,943,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/92002.jpg 1632,1048,1701,1121,41
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/92134.jpg 608,921,662,992,27
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/92306.jpg 1701,978,1742,1040,5
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/92338.jpg 651,395,780,508,39 1501,412,1619,516,35 1079,379,1214,489,10 505,299,625,400,25 647,278,776,380,17 917,376,1055,492,37 511,415,631,524,32 1356,393,1480,503,0 1771,453,1864,553,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/92397.jpg 1580,989,1646,1057,41
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/92409.jpg 777,401,883,497,27
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/92514.jpg 1851,986,1886,1020,31 1318,212,1508,371,12 802,1016,821,1037,42
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/92767.jpg 689,1064,759,1133,31
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/92807.jpg 1906,867,1929,898,8 74,596,170,692,30
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/9296.jpg 756,883,790,920,42 1129,933,1152,957,6 1083,934,1106,957,44 1107,932,1126,957,23 628,889,665,926,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/93065.jpg 1162,707,1210,751,17 464,944,490,972,42 1600,750,1636,791,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/9312.jpg 1284,690,1339,748,6
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/93140.jpg 61,818,130,911,29
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/94034.jpg 1036,828,1070,865,31 459,854,488,885,12 874,886,910,920,43 959,833,992,867,30 852,831,883,868,44 813,833,846,869,13 889,833,925,868,23 299,866,324,896,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/94571.jpg 1245,726,1305,790,4 1385,804,1444,864,3 1310,727,1372,792,23 1387,868,1450,933,20 1391,934,1452,996,7
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/94671.jpg 770,1282,792,1309,36
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/94799.jpg 1336,889,1362,914,42 1434,925,1447,945,44 1230,885,1255,915,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/95021.jpg 1372,641,1450,724,23 1836,830,1909,918,7
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/95231.jpg 656,946,678,970,30 679,945,699,969,23 1778,635,1828,738,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/95551.jpg 1544,1042,1575,1093,6
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/95568.jpg 1368,1039,1438,1112,30
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/96080.jpg 1704,954,1773,1068,2
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/96101.jpg 1918,889,1948,928,1 1853,886,1886,926,34 1397,978,1424,1008,18
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/96327.jpg 526,1017,550,1039,6 523,980,553,1009,18
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/9649.jpg 1364,960,1386,980,2
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/96737.jpg 860,875,887,904,42 1202,956,1222,976,26 1202,986,1220,1007,26 1203,926,1221,947,25 745,876,770,905,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/96997.jpg 553,922,569,941,6 533,922,552,944,30 570,920,588,944,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/9708.jpg 764,535,844,605,27
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/97083.jpg 1804,471,1871,534,27
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/97090.jpg 1256,846,1277,866,39 1392,851,1412,872,35 1231,822,1252,842,25 1256,822,1278,844,17 1231,845,1251,865,32 1444,853,1463,874,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/97185.jpg 1477,694,1568,781,36
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/97323.jpg 453,818,505,893,30
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/97462.jpg 1830,893,1856,923,6 1775,891,1800,923,44 1801,893,1828,923,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/97605.jpg 1206,956,1233,984,6 1159,982,1186,1005,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/97667.jpg 1878,688,2024,870,3
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/97853.jpg 700,877,756,933,21
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/98092.jpg 1194,988,1262,1052,16 1204,862,1258,914,25 1378,958,1398,980,30 1412,1001,1426,1016,3
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/9817.jpg 1315,892,1347,922,42 1205,892,1234,923,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/982.jpg 745,754,805,817,39 996,740,1061,803,35 870,744,936,806,37 630,765,688,826,32
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/98228.jpg
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/98494.jpg 1729,802,1769,856,0
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/98509.jpg 677,817,726,868,42 1195,875,1228,908,6 1124,876,1158,909,44 1162,873,1192,908,23 510,839,549,883,14
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/98599.jpg 719,927,780,986,36
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/98615.jpg 1228,929,1272,966,38
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/98646.jpg 1142,935,1160,956,0 1162,936,1181,954,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/98728.jpg 1832,922,1922,1021,1 1382,514,1502,624,21 1260,493,1389,602,24 1130,482,1257,590,36
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/98791.jpg 1234,825,1293,882,44 1232,882,1290,942,23
+C:\Users\kong\Desktop\pro2024\yolov8-pytorch-traffic_sign_01\VOCdevkit/VOC2007/JPEGImages/98811.jpg 1213,965,1231,983,2 1587,971,1601,991,2 119,611,183,695,21 58,627,117,704,23 1187,971,1203,986,38
